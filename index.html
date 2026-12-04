@@ -99,6 +99,36 @@
       display: block;
     }
 
+    .partner-profile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .partner-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .partner-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+      line-height: 1.25;
+    }
+
+    .partner-role {
+      font-size: 0.88rem;
+      opacity: 0.78;
+      margin-top: 2px;
+    }
+
     a {
       color: inherit;
       text-decoration: none;
@@ -633,6 +663,13 @@
         </div>
 
         <aside class="hero-card">
+          <div class="partner-profile">
+            <img src="ildus.jpg" alt="Илдус Янбухтин — независимый партнёр Greenleaf" class="partner-avatar">
+            <div>
+              <div class="partner-name">Илдус Янбухтин</div>
+              <div class="partner-role">Независимый партнёр Greenleaf</div>
+            </div>
+          </div>
           <div class="hero-card-label">Принцип работы</div>
           <h2>Сначала задача — потом рекомендация</h2>
           <p>
